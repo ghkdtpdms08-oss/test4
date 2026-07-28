@@ -1,0 +1,6 @@
+{
+  "name": "초등학교 교직원 연수 이수증 제출 및 자동 취합 시스템",
+  "description": "교직원 연수 이수증 이미지 AI OCR 자동 인식, 부서별/연수유형별 자동 분류, 연수 확인서 인쇄/PDF 저장, 구글 시트 연동 취합 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
